@@ -4,7 +4,7 @@ using namespace std;
 int countSpace(vector<char> &s){
     int count=0;
     for(int i=0; i<s.size(); i++){
-        if(s[i]==' '){
+        if(isspace(s[i])){
             count++;
 
         }
