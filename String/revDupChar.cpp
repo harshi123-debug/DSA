@@ -3,13 +3,13 @@
 using namespace std;
 
 string removeDuplicates(string &s) {
-    bool visited[256] = {false};
+    bool visited[26] = {false};
     string ans = "";
 
     for(int i = 0; i < s.size(); i++) {
-        if(visited[s[i]] == false) {
+        if(visited[s[i]-'a'] == false) {
             ans += s[i];
-            visited[s[i]] = true;
+            visited[s[i]-'a'] = true;
         }
     }
 
