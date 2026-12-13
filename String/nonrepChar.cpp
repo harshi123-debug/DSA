@@ -17,6 +17,7 @@ char firstNonRepeating(string &s) {
            
         }
     }
+    
 return 0;
    
 }
