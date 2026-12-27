@@ -5,23 +5,9 @@ bool isRotation(string s1, string s2) {
 
     if (s1.length() != s2.length()) {
         return false;
+
     }
-
-    vector<char> v;
-
-    for (int i = 0; i < s1.length(); i++) {
-        v.push_back(s1[i]);
-    }
-
-    for (int i = 0; i < s1.length(); i++) {
-        v.push_back(s1[i]);
-    }
-
-    string temp = "";
-
-    for (int i = 0; i < v.size(); i++) {
-        temp += v[i];
-    }
+    string temp = s1+s1;
 
     if (temp.find(s2) != string::npos) {
         return true;
@@ -31,8 +17,19 @@ bool isRotation(string s1, string s2) {
 }
 
 int main() {
-    string s1 = "abcd";
-    string s2 = "cdab";
+    string s1;
+    
+    
+    cout<<"Enter s1: ";
+    cin>>s1;
+
+    string s2;
+    
+
+    cout<<"Enter s2: ";
+    cin>>s2;
+
+
 
     if (isRotation(s1, s2)) {
         cout << "Yes";
