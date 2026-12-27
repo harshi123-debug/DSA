@@ -1,4 +1,4 @@
-#include <iostream>
+#include <bits/stdc++.h>
 using namespace std;
 
 bool checkAnagram(string s1, string s2) {
@@ -7,26 +7,14 @@ bool checkAnagram(string s1, string s2) {
         return false;
     }
 
-    int freq[256] = {0};
+    sort(s1.begin(), s1.end());
+    sort(s2.begin(), s2.end());
 
-    // First string ke characters ki frequency increase
-    for(int i = 0; i < s1.length(); i++) {
-        freq[s1[i]]++;
+    if(s1==s2){
+        return true;
+    }else{
+        return false;
     }
-
-    // Second string ke characters ki frequency decrease
-    for(int i = 0; i < s2.length(); i++) {
-        freq[s2[i]]--;
-    }
-
-    // Check all frequencies are zero
-    for(int i = 0; i < 256; i++) {
-        if(freq[i] != 0) {
-            return false;
-        }
-    }
-
-    return true;
 }
 
 int main() {
