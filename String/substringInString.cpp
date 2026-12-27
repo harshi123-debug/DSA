@@ -1,4 +1,4 @@
-#include <iostream>
+#include <bits/stdc++.h>
 using namespace std;
 
 bool findSubstring(string s, string sub) {
@@ -7,23 +7,11 @@ bool findSubstring(string s, string sub) {
         return false;
     }
 
-    for(int i = 0; i <= s.length() - sub.length(); i++) {
-
-        int j;
-
-        for(j = 0; j < sub.length(); j++) {
-
-            if(s[i + j] != sub[j]) {
-                break;
-            }
-        }
-
-        if(j == sub.length()) {
-            return true;
-        }
-    }
-
-    return false;
+    size_t pos=s.find(sub);
+   if(pos != string :: npos){
+    return true;
+   }
+   return false;
 }
 
 int main() {
