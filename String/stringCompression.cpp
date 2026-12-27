@@ -6,13 +6,13 @@ string compressString(string s) {
     string ans = "";
     int count = 1;
 
-    for(int i = 0; i < s.length(); i++) {
+    for(int i = 1; i <= s.length(); i++) {
 
-        if(i < s.length() - 1 && s[i] == s[i + 1]) {
+        if(i < s.length() && s[i] == s[i - 1]) {
             count++;
         }
         else {
-            ans += s[i];
+            ans += s[i-1];
             ans += to_string(count);
             count = 1;
         }
